@@ -12,6 +12,22 @@ A Python/Jupyter notebook recovered from Fahad Javaid's exploratory cricket data
 
 This is exploratory data analysis, not a prediction or recommendation system. It does not estimate competitive performance beyond the input records.
 
+## Interactive browser dashboard
+
+The separate Streamlit dashboard in `public_demo/app.py` makes the notebook's exploratory operations interactive: filter matches by playing team/ground, compare wins and appearances, group batting runs and sixes, pivot sample deliveries by season/match number, and inspect table shapes and rows.
+
+**Fictional data only:** the public demonstration generates 36 invented batting rows, 18 match results and 216 sample delivery rows from fictional teams, grounds, players and future-season identifiers. These are never historical cricket or PSL records. It does not accept uploads, request outside data or train a predictive model. The original notebook still supports appropriately licensed CSV inputs locally.
+
+Run the public dashboard with Python 3.12:
+
+```shell
+python -m venv .venv
+python -m pip install -r public_demo/requirements.txt
+python -m streamlit run public_demo/app.py
+```
+
+On Streamlit Community Cloud use the entry point `public_demo/app.py`, Python 3.12 and the pinned dependencies in `public_demo/requirements.txt`. The dashboard source and fictional generator are independent of the original notebook and input files.
+
 ## Getting started
 
 Use Python 3.10 or newer. From the repository root:
@@ -32,7 +48,9 @@ Place the three appropriately licensed CSV files in `data/` as described in [the
 python -m unittest discover -s tests -v
 ```
 
-The tests execute every current code cell in order against small synthetic fixtures, including the chart cells and final pivot. Passing these tests verifies the notebook's executable structure and illustrative operations, not real-world cricket statistics.
+The tests execute every current notebook code cell in order against small synthetic fixtures, including the chart cells and final pivot. Dashboard tests check deterministic fictional data, grouped counts and sums, and execute all four interactive sections with Streamlit's AppTest, including empty selections and pivot filtering. Passing these tests verifies the code and illustrative operations, not real-world cricket statistics.
+
+Install both dependency sets before running all tests (`python -m pip install -r requirements.txt -r public_demo/requirements.txt`).
 
 ## Publication notes
 
@@ -40,7 +58,7 @@ The original notebook's absolute Windows file paths, cached outputs and empty ce
 
 ## Technologies
 
-Python, Jupyter Notebook, pandas, NumPy and Matplotlib.
+Python, Jupyter Notebook, pandas, NumPy, Matplotlib and Streamlit.
 
 ## Author
 
