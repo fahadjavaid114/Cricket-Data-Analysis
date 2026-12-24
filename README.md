@@ -2,6 +2,8 @@
 
 A Python/Jupyter notebook recovered from Fahad Javaid's exploratory cricket data analysis practice. It explores cricket batting records, match results, and Pakistan Super League data through pandas operations and basic visualizations.
 
+**Live demo:** [Open the fictional-data cricket dashboard](https://cricket-data-analysis-fahad.streamlit.app/)
+
 ## What it covers
 
 - Inspecting datasets using row counts, shapes, sample rows and column information.
