@@ -1,8 +1,8 @@
 # Cricket Data Analysis
 
-A Python/Jupyter notebook recovered from Fahad Javaid's exploratory cricket data analysis practice. It explores cricket batting records, match results, and Pakistan Super League data through pandas operations and basic visualizations.
+**Live demo:** [https://cricket-data-analysis-fahad.streamlit.app/](https://cricket-data-analysis-fahad.streamlit.app/)
 
-**Live demo:** [Open the fictional-data cricket dashboard](https://cricket-data-analysis-fahad.streamlit.app/)
+A Python/Jupyter notebook recovered from Fahad Javaid's exploratory cricket data analysis practice. It explores cricket batting records, match results, and Pakistan Super League data through pandas operations and basic visualizations.
 
 ## What it covers
 
@@ -30,7 +30,14 @@ python -m streamlit run public_demo/app.py
 
 On Streamlit Community Cloud use the entry point `public_demo/app.py`, Python 3.12 and the pinned dependencies in `public_demo/requirements.txt`. The dashboard source and fictional generator are independent of the original notebook and input files.
 
-## Getting started
+## Local run setup
+
+Clone the repository (or download its ZIP and open the extracted folder):
+
+```sh
+git clone https://github.com/fahadjavaid114/Cricket-Data-Analysis.git
+cd Cricket-Data-Analysis
+```
 
 Use Python 3.10 or newer. From the repository root:
 
